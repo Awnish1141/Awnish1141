@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Awnish Kumar Thakur
 
-<!--
-**Awnish1141/Awnish1141** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an electrical engineer at Saga Research and Consulting in Nepal. I build Python tools for electricity distribution networks, from smart meter data to power flow simulation.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Feeder State Estimation](https://github.com/Awnish1141/feeder-state-estimation)**: estimates loads and voltages on an 11 kV feeder with few meters, and coordinates batteries, solar and micro-hydro.
+- **[Tallo Nallu Grid Monitor](https://github.com/Awnish1141/tallo-nallu-grid-monitor)**: combines live smart meter readings with an OpenDSS model to map the voltage of a village network.
+- **[Feeder Fault Locator](https://github.com/Awnish1141/feeder-fault-locator)**: finds the location of a fault from voltage measurements.
+- **[Smart Meter Billing](https://github.com/Awnish1141/smart-meter-billing)**: turns meter readings into monthly bills using Nepal's domestic tariff.
+
+## Tools
+
+Python, OpenDSS, pandas, NumPy, SciPy, SQLite, Folium
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/awnish-thakur-294b5b1bb)
